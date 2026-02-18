@@ -1,0 +1,39 @@
+/* Same styling as your encoder site */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+}
+
+button {
+  background: #00b09b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #008875;
+}
+
+.output {
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 5px;
+  font-family: monospace;
+  min-height: 50px;
+}
